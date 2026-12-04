@@ -124,3 +124,16 @@ if task and task.spawn then
 else
     coroutine.wrap(main)()
 end
+-- TAB KIRITO
+local SkinTab = Window:CreateTab("⚔️ Kirito", nil)
+SkinTab:CreateSection("Nhan vat Anime")
+SkinTab:CreateParagraph({
+    Title = "Kirito (SAO)",
+    Content = "Black Swordsman",
+})
+Theme = "Ocean"
+SkinTab:CreateImage({
+    Image = "rbxassetid://13096621289", 
+    ScaleType = Enum.ScaleType.Fit,
+    Height = 200, 
+})
