@@ -6,7 +6,7 @@ local Config = {
     Name    = "Zenko",
     Version = "1.0.0",
     Author  = "anhnhat",
-    Key     = "anhnhatdeptrai",
+    Key     = "anhnhatdeptrai","anhnhatdz",
     Debug   = true,
 }
 
